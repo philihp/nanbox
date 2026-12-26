@@ -69,7 +69,7 @@
     "@philihp/prettier-config": "1.0.0",
     "@types/node": "24.19.5",
     "eslint": "10.17.0",
-    "globals": "17.15.0",
+    "globals": "17.15.1",
     "husky": "9.1.7",
     "lint-staged": "17.7.1",
     "prettier": "3.10.3",
